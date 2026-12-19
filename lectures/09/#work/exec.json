@@ -1,0 +1,1326 @@
+{
+    "ts": "2026-12-19T14:22:54+00:00",
+    "thread_id": "6e73c67f-6dd3-4170-ab55-018dd3df3b26",
+    "sequence_id": "4143603d-a4c5-450b-b427-bc6c9c27d8a0",
+    "question": "第2回のテーマについて教えてください。",
+    "versions": {
+        "model": "gemini-3.5-flash-lite",
+        "system_prompt_sha256": "657aa0594389",
+        "index": {
+            "path": "/workspaces/open-quri/apps/demo-api/data/index.sqlite",
+            "modified_at": "2026-12-14T12:19:30+00:00"
+        }
+    },
+    "tool_calls": [
+        {
+            "name": "keyword_search",
+            "args": {
+                "query": "第2回"
+            },
+            "results": [
+                {
+                    "block_id": "e16fe244-bee3-4aa3-9a62-996191216969",
+                    "title": "第8回　宿題",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "宿題の進め方（実装）：ゲートにルールを 1 つ足す 出典に書いたページが、検索で取得したページに含まれるかを確かめるルールを足します。- 書き換える場所：app/gate.py の check_answer - 引数 retrieved に"
+                },
+                {
+                    "block_id": "61db34a8-00b0-4a98-b3a9-9f258b3fca39",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "2/4 何を記録すれば、再現し、比べられるか？ 再現性の限界：同じ条件でも、出力は揺れる 再現するのは1回の点数ではなく、点数の分布 temperature を 0 にしても、出力が毎回同じになるとは限らない（演習の採点 app/judge"
+                },
+                {
+                    "block_id": "520bfc53-bd85-4ef7-82a2-3a44e0f3ec00",
+                    "title": "第8回_演習資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "宿題の進め方（実装）：ゲートにルールを 1 つ足す 出典に書いたページが、検索で取得したページに含まれるかを確かめるルールを足します。- 書き換える場所：app/gate.py の check_answer - 引数 retrieved に"
+                },
+                {
+                    "block_id": "3a7fcea1-fa47-4046-8909-b878725007bc",
+                    "title": "第8回_演習資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "STEP 2：原因を run とトレースで切り分ける 何を変えたせいで、どこで落ちたのかを、記録から説明します。 - 1． Runs で、STEP 1 の run と「出典の指示なし」の 2つにチェックを入れます - 2． 一覧の上に出る "
+                },
+                {
+                    "block_id": "ea9fe47f-613e-4932-878f-e5e1dd31b166",
+                    "title": "第8回_演習資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "段階1：退行ケースと判定のルール 退行ケース：退行判定用のケースです。 今は正しく答えられる質問に、答えられなくなったら「退行」です。 ポイント：どのルールも、LLM を呼ばずにコードで判定します。を呼ばずにコードで判定します。 1 件でも"
+                }
+            ]
+        },
+        {
+            "name": "keyword_search",
+            "args": {
+                "query": "第2回 テーマ"
+            },
+            "results": [
+                {
+                    "block_id": "d9998f7a-77b3-4552-b8f9-2996ea8841b5",
+                    "title": "第8回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "皆さんこんばんは。 お時間になりましたので、AIエンジニアリング実践講座第8回、MLOpsとライフサイクル管理というテーマで講義を実施します。 冒頭何個か案内事項がありますので、確認いただければと思います。 1点目が12月21日月曜日、第1"
+                },
+                {
+                    "block_id": "69ce12b2-c7ba-478a-aa26-8638302384c0",
+                    "title": "第5回 演習資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "長い講義資料をチャンクに分ける 長い講義資料 第2回の講義資料から（抜粋・整形） - PEFT：モデル全体ではなく、一部だけを学習する - 全パラメータを更新するFTは重い。全パラメータを更新するFTは重い。 少数のパラメータだけを学習する"
+                },
+                {
+                    "block_id": "db28ad97-7888-4514-a37e-2c573ec36528",
+                    "title": "第5回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "皆さんこんばんは。 お時間になりましたので、AIエンジニアリング実践講座2026オータムを開始していきたいと思います。 本日、第5回というところで、基盤モデルとデータというテーマで講義を実施します。ZoomのURLについて、おそらく今ここに"
+                },
+                {
+                    "block_id": "e16fe244-bee3-4aa3-9a62-996191216969",
+                    "title": "第8回　宿題",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "宿題の進め方（実装）：ゲートにルールを 1 つ足す 出典に書いたページが、検索で取得したページに含まれるかを確かめるルールを足します。- 書き換える場所：app/gate.py の check_answer - 引数 retrieved に"
+                },
+                {
+                    "block_id": "61db34a8-00b0-4a98-b3a9-9f258b3fca39",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "2/4 何を記録すれば、再現し、比べられるか？ 再現性の限界：同じ条件でも、出力は揺れる 再現するのは1回の点数ではなく、点数の分布 temperature を 0 にしても、出力が毎回同じになるとは限らない（演習の採点 app/judge"
+                }
+            ]
+        },
+        {
+            "name": "vector_search",
+            "args": {
+                "query": "第2回のテーマ"
+            },
+            "results": [
+                {
+                    "block_id": "25ba203d-f619-4fc1-90c8-366ca0af7062",
+                    "title": "第二回 文字起こし資料",
+                    "retrieval_source": "vector",
+                    "score": 0.7338987767136531,
+                    "visible": false,
+                    "excerpt": "APIって何ですかとかもそうですし、自己注意とかMoEとかよくわかんない人は、一応スライドを入れてるので読んでもらえればと思います。 じゃあ時間押してるのでごめんなさい。 このまま演習に渡しましょうかね。 質問が出てたら、後で手元で回答して"
+                },
+                {
+                    "block_id": "f73d0383-d141-47e9-8b93-70631c4f1f10",
+                    "title": "第5回 文字起こし資料",
+                    "retrieval_source": "vector",
+                    "score": 0.7319021542223195,
+                    "visible": false,
+                    "excerpt": "例えば資料一覧っていうのを最初に見るべきファイルがあって、そこの資料一覧ってページを見ると、私たちがどういうデータを持っているかっていうところが第1回の講義データを持ってますよ、第2回の講義データ持ってますよ、第3回の講義データ持ってますよ"
+                },
+                {
+                    "block_id": "05c922a7-291f-4ef4-bfbf-5e6ae658690b",
+                    "title": "第3回 演習講義資料",
+                    "retrieval_source": "vector",
+                    "score": 0.7278239431121529,
+                    "visible": true,
+                    "excerpt": "第2回 宿題の解説 LoRA の学習で変わったことと変わらなかったことを整理し、今日の演習につなげる（最初の約 5 分）。分）。 - 基礎 - CONFIG の lora・lr・num_train_epochs のどれか 1 つを変えて再学"
+                },
+                {
+                    "block_id": "25ba203d-f619-4fc1-90c8-366ca0af7062",
+                    "title": "第二回 文字起こし資料",
+                    "retrieval_source": "vector",
+                    "score": 0.7272105203142467,
+                    "visible": false,
+                    "excerpt": "APIって何ですかとかもそうですし、自己注意とかMoEとかよくわかんない人は、一応スライドを入れてるので読んでもらえればと思います。 じゃあ時間押してるのでごめんなさい。 このまま演習に渡しましょうかね。 質問が出てたら、後で手元で回答して"
+                },
+                {
+                    "block_id": "25ba203d-f619-4fc1-90c8-366ca0af7062",
+                    "title": "第二回 文字起こし資料",
+                    "retrieval_source": "vector",
+                    "score": 0.726775607104061,
+                    "visible": false,
+                    "excerpt": "APIって何ですかとかもそうですし、自己注意とかMoEとかよくわかんない人は、一応スライドを入れてるので読んでもらえればと思います。 じゃあ時間押してるのでごめんなさい。 このまま演習に渡しましょうかね。 質問が出てたら、後で手元で回答して"
+                }
+            ]
+        }
+    ],
+    "answer_basis": {
+        "declared": true,
+        "answer_type": "grounded",
+        "declared_ids": [
+            "25ba203d-f619-4fc1-90c8-366ca0af7062"
+        ],
+        "accepted_ids": [],
+        "rejected": [
+            {
+                "id": "25ba203d-f619-4fc1-90c8-366ca0af7062",
+                "reason": "not_visible"
+            }
+        ]
+    },
+    "citations": [],
+    "answer": "「AIエンジニアリング実践講座」の第2回では、**「LoRAで回答形式を学習して学習前後を比較してみよう」**というテーマが扱われています。\n\n具体的には、LLM（大規模言語モデル）を使用する際のアプローチの一つとして、モデルそのものを学習（ファインチューニング）させることで、挙動や回答形式がどのように変化するかを確認・比較する内容となっています。",
+    "answer_chars": 175,
+    "elapsed_s": 5.4,
+    "usage": {
+        "input_tokens": 29857,
+        "output_tokens": 204
+    }
+}
+{
+    "ts": "2026-12-19T14:23:07+00:00",
+    "thread_id": "6e73c67f-6dd3-4170-ab55-018dd3df3b26",
+    "sequence_id": "150d9f07-fdaf-4e67-9a4e-571514f3fd86",
+    "question": "第4回のテーマについて教えてください。",
+    "versions": {
+        "model": "gemini-3.5-flash-lite",
+        "system_prompt_sha256": "657aa0594389",
+        "index": {
+            "path": "/workspaces/open-quri/apps/demo-api/data/index.sqlite",
+            "modified_at": "2026-12-14T12:19:30+00:00"
+        }
+    },
+    "tool_calls": [
+        {
+            "name": "keyword_search",
+            "args": {
+                "query": "第4回"
+            },
+            "results": [
+                {
+                    "block_id": "6cc45b0e-6617-4aa5-a8c9-c4b3b7410358",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "監視で見つけた失敗を評価セットに足し、ループを閉じる - 本番で見つけた失敗を評価セットに足すと、次の変更からゲートで守られる - 第4回の「実際の失敗から始め、見つけた失敗を足して版を上げる」（スライド28・148）の実践 **Figur"
+                },
+                {
+                    "block_id": "1a831209-7855-40bd-9231-48243fa17328",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "ゲートの限界：評価セットにないものは守れない ゲートが守れるのは、評価セットが表している範囲だけ ■ 評価セットにない種類の質問で品質が落ちても、ゲートは通る ■ 評価セットに合わせてプロンプトを調整し続けると、点数だけが上がる（過適合） "
+                },
+                {
+                    "block_id": "b77ae849-5afb-4215-9b83-ae925873351d",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "閾値:退行は1件で止め、平均は揺れを超えたかで判定する 3/4 変更を、どう自動で止めるか？ 閾値＝退行の1件＋揺れを超えた低下＋絶対の下限 固定の閾値で1回だけ判定すると、同じ PR が通ったり落ちたりする - 退行のケースは1件でも落ち"
+                },
+                {
+                    "block_id": "9c17ff41-08b5-48bf-8eab-138ce747ad60",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "費用は2か所でかかる：回答を作る費用と、判定する費用 - 3/4 変更を、どう自動で止めるか？ - 判定が安くても、判定する回答を作るのに費用がかかる - - 軸1（回答を作るか）：回答を作らずに済む検査は毎回走らせる。軸1（回答を作るか）"
+                },
+                {
+                    "block_id": "16b799a2-6bb3-4512-8465-a5e0fa99fa08",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "2/4 何を記録すれば、再現し、比べられるか？ 評価セットにも採点役にも版がある：版が違えば、測り直す 物差しにも版がある。 版が違う点数は比べない - 評価セットは失敗を足して育てる（第4回スライド148）。 v1に本番の失敗を足すと v"
+                }
+            ]
+        },
+        {
+            "name": "keyword_search",
+            "args": {
+                "query": "第4回 評価"
+            },
+            "results": [
+                {
+                    "block_id": "6cc45b0e-6617-4aa5-a8c9-c4b3b7410358",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "監視で見つけた失敗を評価セットに足し、ループを閉じる - 本番で見つけた失敗を評価セットに足すと、次の変更からゲートで守られる - 第4回の「実際の失敗から始め、見つけた失敗を足して版を上げる」（スライド28・148）の実践 **Figur"
+                },
+                {
+                    "block_id": "1a831209-7855-40bd-9231-48243fa17328",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "ゲートの限界：評価セットにないものは守れない ゲートが守れるのは、評価セットが表している範囲だけ ■ 評価セットにない種類の質問で品質が落ちても、ゲートは通る ■ 評価セットに合わせてプロンプトを調整し続けると、点数だけが上がる（過適合） "
+                },
+                {
+                    "block_id": "b77ae849-5afb-4215-9b83-ae925873351d",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "閾値:退行は1件で止め、平均は揺れを超えたかで判定する 3/4 変更を、どう自動で止めるか？ 閾値＝退行の1件＋揺れを超えた低下＋絶対の下限 固定の閾値で1回だけ判定すると、同じ PR が通ったり落ちたりする - 退行のケースは1件でも落ち"
+                },
+                {
+                    "block_id": "9c17ff41-08b5-48bf-8eab-138ce747ad60",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "費用は2か所でかかる：回答を作る費用と、判定する費用 - 3/4 変更を、どう自動で止めるか？ - 判定が安くても、判定する回答を作るのに費用がかかる - - 軸1（回答を作るか）：回答を作らずに済む検査は毎回走らせる。軸1（回答を作るか）"
+                },
+                {
+                    "block_id": "16b799a2-6bb3-4512-8465-a5e0fa99fa08",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "2/4 何を記録すれば、再現し、比べられるか？ 評価セットにも採点役にも版がある：版が違えば、測り直す 物差しにも版がある。 版が違う点数は比べない - 評価セットは失敗を足して育てる（第4回スライド148）。 v1に本番の失敗を足すと v"
+                }
+            ]
+        },
+        {
+            "name": "keyword_search",
+            "args": {
+                "query": "第4回 評価セット"
+            },
+            "results": [
+                {
+                    "block_id": "6cc45b0e-6617-4aa5-a8c9-c4b3b7410358",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "監視で見つけた失敗を評価セットに足し、ループを閉じる - 本番で見つけた失敗を評価セットに足すと、次の変更からゲートで守られる - 第4回の「実際の失敗から始め、見つけた失敗を足して版を上げる」（スライド28・148）の実践 **Figur"
+                },
+                {
+                    "block_id": "1a831209-7855-40bd-9231-48243fa17328",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "ゲートの限界：評価セットにないものは守れない ゲートが守れるのは、評価セットが表している範囲だけ ■ 評価セットにない種類の質問で品質が落ちても、ゲートは通る ■ 評価セットに合わせてプロンプトを調整し続けると、点数だけが上がる（過適合） "
+                },
+                {
+                    "block_id": "b77ae849-5afb-4215-9b83-ae925873351d",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "閾値:退行は1件で止め、平均は揺れを超えたかで判定する 3/4 変更を、どう自動で止めるか？ 閾値＝退行の1件＋揺れを超えた低下＋絶対の下限 固定の閾値で1回だけ判定すると、同じ PR が通ったり落ちたりする - 退行のケースは1件でも落ち"
+                },
+                {
+                    "block_id": "9c17ff41-08b5-48bf-8eab-138ce747ad60",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "費用は2か所でかかる：回答を作る費用と、判定する費用 - 3/4 変更を、どう自動で止めるか？ - 判定が安くても、判定する回答を作るのに費用がかかる - - 軸1（回答を作るか）：回答を作らずに済む検査は毎回走らせる。軸1（回答を作るか）"
+                },
+                {
+                    "block_id": "16b799a2-6bb3-4512-8465-a5e0fa99fa08",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "2/4 何を記録すれば、再現し、比べられるか？ 評価セットにも採点役にも版がある：版が違えば、測り直す 物差しにも版がある。 版が違う点数は比べない - 評価セットは失敗を足して育てる（第4回スライド148）。 v1に本番の失敗を足すと v"
+                }
+            ]
+        },
+        {
+            "name": "vector_search",
+            "args": {
+                "query": "AIエンジニアリング実践講座 第4回 テーマ"
+            },
+            "results": [
+                {
+                    "block_id": "18098bc3-b5fb-4e33-9f77-7b368d4e9c64",
+                    "title": "第4回 文字起こし資料",
+                    "retrieval_source": "vector",
+                    "score": 0.7968345453802931,
+                    "visible": false,
+                    "excerpt": "皆さんお時間になりましたので講座の方開始していきたいと思います。 ということで、ただいまからAIエンジニアリング実践講座2026 Autumnを開始します。 今日は第4回というところでモデルの評価と問題設定というテーマで、岩澤先生と佐藤さん"
+                },
+                {
+                    "block_id": "7960be15-3195-42a4-9fd1-7eda383ce513",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "vector",
+                    "score": 0.7817878826984731,
+                    "visible": true,
+                    "excerpt": "今日は「［5］改善」の土台を作る 前回の振り返り 思い出してみよう：AIエンジニアリングの5つの工程のうち、第8～10回は［5］改善を扱う - ［1］問題設定 - －入力と出力を決める - －評価方法を決める - 本講座 第4回 - ［2］"
+                },
+                {
+                    "block_id": "1cd2c121-fc22-4f80-a5cc-e24df47180af",
+                    "title": "第一回　講義資料",
+                    "retrieval_source": "vector",
+                    "score": 0.777538497780365,
+                    "visible": true,
+                    "excerpt": "カリキュラム構成（全13回） ※ 内容は変更の可能性があります。 日程・講師は別途ご案内します。 用語は各回で説明します **Figure: AIエンジニアリング講座全13回のカリキュラム表** AIエンジニアリング講座のカリキュラム表。A"
+                },
+                {
+                    "block_id": "09e9f14a-8823-4d2d-b5f1-9910c82bb07b",
+                    "title": "第一回　講義資料",
+                    "retrieval_source": "vector",
+                    "score": 0.7768411203861187,
+                    "visible": true,
+                    "excerpt": "講座の進め方 本講座の地図：AI エンジニアリングの工程と各回の対応 **Figure: AIエンジニアリングの工程と各回対応チャート** AIエンジニアリングの主要工程を表した図。左から右に、問題設定（第4回：評価・問題設定）、データ収集"
+                },
+                {
+                    "block_id": "9e18e0b4-1573-4125-8c3f-17dfbaee3a3a",
+                    "title": "第8回 講義資料_予習用",
+                    "retrieval_source": "vector",
+                    "score": 0.774605829225181,
+                    "visible": true,
+                    "excerpt": "岡田 領 - 自己紹介 - シニアAIアーキテクト・リサーチエンジニア - 所属 - 東京大学 松尾・岩澤研究室（2018～） - 株式会社松尾研究所（2020～） - 仕事 - 共同研究で、研究開発・モデル開発から ML システムの開発・"
+                }
+            ]
+        }
+    ],
+    "answer_basis": {
+        "declared": true,
+        "answer_type": "grounded",
+        "declared_ids": [
+            "18098bc3-b5fb-4e33-9f77-7b368d4e9c64",
+            "1cd2c121-fc22-4f80-a5cc-e24df47180af",
+            "09e9f14a-8823-4d2d-b5f1-9910c82bb07b"
+        ],
+        "accepted_ids": [
+            "1cd2c121-fc22-4f80-a5cc-e24df47180af",
+            "09e9f14a-8823-4d2d-b5f1-9910c82bb07b"
+        ],
+        "rejected": [
+            {
+                "id": "18098bc3-b5fb-4e33-9f77-7b368d4e9c64",
+                "reason": "not_visible"
+            }
+        ]
+    },
+    "citations": [
+        {
+            "block_id": "1cd2c121-fc22-4f80-a5cc-e24df47180af",
+            "title": "第一回　講義資料"
+        },
+        {
+            "block_id": "09e9f14a-8823-4d2d-b5f1-9910c82bb07b",
+            "title": "第一回　講義資料"
+        }
+    ],
+    "answer": "「AIエンジニアリング実践講座」の第4回では、**「モデルの評価と問題設定」**（カリキュラム上は評価・問題設定など）がテーマとして扱われています。",
+    "answer_chars": 74,
+    "elapsed_s": 5.9,
+    "usage": {
+        "input_tokens": 32615,
+        "output_tokens": 262
+    }
+}
+{
+    "ts": "2026-12-19T14:23:28+00:00",
+    "thread_id": "6e73c67f-6dd3-4170-ab55-018dd3df3b26",
+    "sequence_id": "4132bb16-1ef5-449a-afc0-6b32b8dec017",
+    "question": "第2回のテーマについて教えてください。そのテーマの応用例まで教えてください。",
+    "versions": {
+        "model": "gemini-3.5-flash-lite",
+        "system_prompt_sha256": "657aa0594389",
+        "index": {
+            "path": "/workspaces/open-quri/apps/demo-api/data/index.sqlite",
+            "modified_at": "2026-12-14T12:19:30+00:00"
+        }
+    },
+    "tool_calls": [
+        {
+            "name": "keyword_search",
+            "args": {
+                "query": "第2回 テーマ LoRA"
+            },
+            "results": [
+                {
+                    "block_id": "69ce12b2-c7ba-478a-aa26-8638302384c0",
+                    "title": "第5回 演習資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "長い講義資料をチャンクに分ける 長い講義資料 第2回の講義資料から（抜粋・整形） - PEFT：モデル全体ではなく、一部だけを学習する - 全パラメータを更新するFTは重い。全パラメータを更新するFTは重い。 少数のパラメータだけを学習する"
+                },
+                {
+                    "block_id": "ea9fe47f-613e-4932-878f-e5e1dd31b166",
+                    "title": "第8回_演習資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "段階1：退行ケースと判定のルール 退行ケース：退行判定用のケースです。 今は正しく答えられる質問に、答えられなくなったら「退行」です。 ポイント：どのルールも、LLM を呼ばずにコードで判定します。を呼ばずにコードで判定します。 1 件でも"
+                },
+                {
+                    "block_id": "be002851-97f5-4f22-ac6e-1f0356ec888a",
+                    "title": "第8回 演習資料_予習用",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "段階1：退行ケースと判定のルール 退行ケース：退行判定用のケースです。 今は正しく答えられる質問に、答えられなくなったら「退行」です。 **Figure: 退行ケースの例 (lec08_regression.jsonl)** 3つの退行ケー"
+                },
+                {
+                    "block_id": "d9998f7a-77b3-4552-b8f9-2996ea8841b5",
+                    "title": "第8回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "皆さんこんばんは。 お時間になりましたので、AIエンジニアリング実践講座第8回、MLOpsとライフサイクル管理というテーマで講義を実施します。 冒頭何個か案内事項がありますので、確認いただければと思います。 1点目が12月21日月曜日、第1"
+                },
+                {
+                    "block_id": "d502d537-6caa-4572-a742-7ba4f89484d6",
+                    "title": "第5回 演習資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "比較に使う質問 単一ページ、複数ページ、資料に答えがない質問を分ける。 - 種類 質問の例 確認する根拠 - 単一ページ LoRAは何を固定し何を学ぶか。 QLoRAは何を加えるか。 第2回p.52 - 複数ページ コンパクションとセッショ"
+                }
+            ]
+        }
+    ],
+    "answer_basis": {
+        "declared": true,
+        "answer_type": "grounded",
+        "declared_ids": [
+            "69ce12b2-c7ba-478a-aa26-8638302384c0",
+            "ea9fe47f-613e-4932-878f-e5e1dd31b166"
+        ],
+        "accepted_ids": [
+            "69ce12b2-c7ba-478a-aa26-8638302384c0",
+            "ea9fe47f-613e-4932-878f-e5e1dd31b166"
+        ],
+        "rejected": []
+    },
+    "citations": [
+        {
+            "block_id": "69ce12b2-c7ba-478a-aa26-8638302384c0",
+            "title": "第5回 演習資料"
+        },
+        {
+            "block_id": "ea9fe47f-613e-4932-878f-e5e1dd31b166",
+            "title": "第8回_演習資料"
+        }
+    ],
+    "answer": "「AIエンジニアリング実践講座」の第2回では、**「LoRAで回答形式を学習して学習前後を比較してみよう」**というテーマが扱われています。\n\n講座の資料や演習では、主に以下の内容が解説されています。\n* **PEFT（Parameter-Efficient Fine-Tuning）の仕組み**：大規模言語モデル（LLM）のすべてのパラメータを更新するのではなく、少数のパラメータや追加部分だけを効率よく学習する方法。\n* **LoRA（Low-Rank Adaptation）**：モデルの元の重み（パラメータ）は固定したまま、小さな「差分」（細長い行列の積で表される低ランクの追加部分）だけを学習させる手法。\n* **QLoRA**：LoRAに加えて元の重みを4bit等に量子化（圧縮）し、GPU1台などの限られたメモリ環境でも大きなモデルの調整を可能にする手法。\n\n---\n\n### LoRAの応用例\nLoRAをはじめとするPEFT技術は、大規模な言語モデルを目的に合わせて効率よくカスタマイズできるため、さまざまな実務・応用シーンで活用されています。\n\n1. **特定フォーマット（JSONなど）や出力スタイルの固定**\n   * 「必ず指定されたJSONのスキーマ構造で回答する」「特定のトーンや社内規定の文体で文章を生成する」といった、プロンプトの工夫だけではブレやすい出力形式の厳格な統制。\n2. **ドメイン特化（専門知識・業界用語への適応）**\n   * 医療、法律、金融、あるいは自社独自の業務マニュアルなど、一般の事前学習モデルが持っていない専門的な語彙や文脈にモデルを適応させる。\n3. **対話チャットボットのキャラクターづけや対話スタイルの調整**\n   * ブランドのイメージキャラクターとしての口調や、特定のユーザー対応フロー（カスタマーサポートの初期対応など）に合わせた受け答えの最適化。\n4. **低リソース環境での継続的学習（Edge AI等）**\n   * サーバーのコストやGPUの制約が厳しい環境において、フルスクラッチや全パラメータのファインチューニングを行わず、軽量な追加モジュール（LoRAウェイト）のみを切り替えることで、複数のタスクにマルチに対応させるシステムの実装。",
+    "answer_chars": 962,
+    "elapsed_s": 4.6,
+    "usage": {
+        "input_tokens": 8324,
+        "output_tokens": 621
+    }
+}
+{
+    "ts": "2026-12-19T14:23:55+00:00",
+    "thread_id": "6e73c67f-6dd3-4170-ab55-018dd3df3b26",
+    "sequence_id": "6319912a-ae75-407f-a3db-14659b10205c",
+    "question": "第4回のテーマについて教えてください。そのテーマの応用例まで教えてください。",
+    "versions": {
+        "model": "gemini-3.5-flash-lite",
+        "system_prompt_sha256": "657aa0594389",
+        "index": {
+            "path": "/workspaces/open-quri/apps/demo-api/data/index.sqlite",
+            "modified_at": "2026-12-14T12:19:30+00:00"
+        }
+    },
+    "tool_calls": [
+        {
+            "name": "keyword_search",
+            "args": {
+                "query": "第4回 評価 問題設定"
+            },
+            "results": [
+                {
+                    "block_id": "7960be15-3195-42a4-9fd1-7eda383ce513",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "今日は「［5］改善」の土台を作る 前回の振り返り 思い出してみよう：AIエンジニアリングの5つの工程のうち、第8～10回は［5］改善を扱う - ［1］問題設定 - －入力と出力を決める - －評価方法を決める - 本講座 第4回 - ［2］"
+                },
+                {
+                    "block_id": "3ef3bfad-d993-461a-bb2b-471fe117edfb",
+                    "title": "第4回 講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "AIエンジニアリング講座 第4回 モデルの評価と問題設定 - 松尾・岩澤研究室 - Matsuo-Iwasawa Lab UTokyo 2026年11月09日 - 東京大学工学系研究科 技術経営戦略学専攻 - 准教授 岩澤有祐 Ver.1."
+                },
+                {
+                    "block_id": "5bc83c4d-f1d9-4959-ad9d-61f82a0bcab3",
+                    "title": "第4回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "Quriもこの講義時間中使えるようにはなっているので、一次受けの質問とかは是非Quri活用いただいて、講師に直接聞いてみたいみたいな質問があれば、ライブQAの方に投げていただくみたいな感じでしていただけたらという風に思います。 ということで"
+                },
+                {
+                    "block_id": "18098bc3-b5fb-4e33-9f77-7b368d4e9c64",
+                    "title": "第4回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "皆さんお時間になりましたので講座の方開始していきたいと思います。 ということで、ただいまからAIエンジニアリング実践講座2026 Autumnを開始します。 今日は第4回というところでモデルの評価と問題設定というテーマで、岩澤先生と佐藤さん"
+                },
+                {
+                    "block_id": "dda091c1-4942-43cc-ab51-12c6b866f208",
+                    "title": "第二回　講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "今日は「［3］モデル学習」の中身、基盤モデルそのものを扱う 思い出してみよう：AIエンジニアリングの5つの工程は？ 今日扱うのはどれ？今日扱うのはどれ？ （答えは下の図） **Figure: AIエンジニアリングの5工程と講座対応** 図は"
+                }
+            ]
+        }
+    ],
+    "answer_basis": {
+        "declared": true,
+        "answer_type": "grounded",
+        "declared_ids": [
+            "3ef3bfad-d993-461a-bb2b-471fe117edfb",
+            "5bc83c4d-f1d9-4959-ad9d-61f82a0bcab3",
+            "18098bc3-b5fb-4e33-9f77-7b368d4e9c64"
+        ],
+        "accepted_ids": [
+            "3ef3bfad-d993-461a-bb2b-471fe117edfb"
+        ],
+        "rejected": [
+            {
+                "id": "5bc83c4d-f1d9-4959-ad9d-61f82a0bcab3",
+                "reason": "not_visible"
+            },
+            {
+                "id": "18098bc3-b5fb-4e33-9f77-7b368d4e9c64",
+                "reason": "not_visible"
+            }
+        ]
+    },
+    "citations": [
+        {
+            "block_id": "3ef3bfad-d993-461a-bb2b-471fe117edfb",
+            "title": "第4回 講義資料"
+        }
+    ],
+    "answer": "「AIエンジニアリング実践講座」の第4回では、**「モデルの評価と問題設定」**がテーマとして扱われています。\n\n講義資料や文字起こしによると、主に以下の内容が解説されています。\n* **モデルの評価の重要性と基本**：AIエンジニアリングの工程における「問題設定（入力と出力を決める、評価方法を決める）」や、モデルの良し悪しをどのように測るかという基本的な考え方。\n* **誰が評価するのかという観点（評価アプローチ）**：\n  * **人（Human）**による評価\n  * **LLM**を用いた評価（LLM-as-a-Judgeなど）\n  * **コード（Code）**や定型的な指標による自動評価\n\n---\n\n### テーマの応用例\nAIやLLMシステム開発における「モデルの評価と問題設定」は、実務において以下のような場面で応用されています。\n\n1. **LLMを用いた自動評価システム（LLM-as-a-Judge）の構築**\n   * 大量の生成テキストやチャットボットの返答に対し、より高性能なLLMを「審査員」として使って、正確性・安全性・トーンなどを自動で採点・スクリーニングする仕組みの実装。\n2. **システム要件に合わせた評価指標（メトリクス）の設計**\n   * 例えば、抽出タスクであればコードによる完全一致やJSONスキーマのバリデーション、要約タスクであればROUGEスコープや意味的類似度（Embedding cosine similarity）など、目的に応じた適切な評価パイプラインの構築。\n3. **継続的インテグレーション（CI/CD）における品質担保**\n   * プロンプトの変更やファインチューニング（LoRA等）を行った際、自動テストコードや評価データセットを用いて、意図しない性能低下やハルシネーション（嘘の出力）の増加が起きていないかをデプロイ前に自動でチェックする仕組み。",
+    "answer_chars": 816,
+    "elapsed_s": 4.1,
+    "usage": {
+        "input_tokens": 8650,
+        "output_tokens": 587
+    }
+}
+{
+    "ts": "2026-12-19T14:24:34+00:00",
+    "thread_id": "6e73c67f-6dd3-4170-ab55-018dd3df3b26",
+    "sequence_id": "cbf2a346-25b7-4202-9248-3ff5d41cb1c0",
+    "question": "第5回の講座の実施日時について教えてください。",
+    "versions": {
+        "model": "gemini-3.5-flash-lite",
+        "system_prompt_sha256": "657aa0594389",
+        "index": {
+            "path": "/workspaces/open-quri/apps/demo-api/data/index.sqlite",
+            "modified_at": "2026-12-14T12:19:30+00:00"
+        }
+    },
+    "tool_calls": [
+        {
+            "name": "keyword_search",
+            "args": {
+                "query": "第5回 実施日時 開催日 スケジュール"
+            },
+            "results": [
+                {
+                    "block_id": "029aa14f-d2dd-4f5c-b0a6-3741bbb118ca",
+                    "title": "第一回　事務アナウンス",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "受講支援システム「Quri」の利用について Quriでは以下機能を提供することで皆さまの受講をサポートいたします。Quriでは以下機能を提供することで皆さまの受講をサポートいたします。 AIチャットで講義に関する疑問を解決 講義スケジュール"
+                },
+                {
+                    "block_id": "56d9131c-73f6-4bc3-aad8-28fc7ef0e971",
+                    "title": "第一回　事務アナウンス",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "受講支援システム「Quri」の利用について 講義スケジュールでは各講義回の実施日時と講義テーマを確認できます。 - ホーム画面に一覧で - スケジュールが表示されています。 - 各講義回をクリックすると、講義毎の - 質問をAIチャットにす"
+                },
+                {
+                    "block_id": "661329d0-a2e6-4b73-bca0-e967e0ef09cf",
+                    "title": "第一回　事務アナウンス",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "受講支援システム「Quri」の利用について 本講座で利用できる機能は以下の通りです。 定期的に機能アップデートを行っています。 **Figure: Quriシステムの画面構成例** Quriシステムの画面例。 左側の枠内にはコース名、講義ス"
+                },
+                {
+                    "block_id": "99df3ad1-0289-4263-b475-1b6347dbce3e",
+                    "title": "受講の手引き Student Guide",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "### **ライブ講義は、10/19(月)より原則毎週 19:00~20:45 (JST) に開催されます。 **Live lectures will generally be held every week from 10:00 a.m."
+                },
+                {
+                    "block_id": "b1bc2fb7-c382-4a7a-9b11-4f198f7a13b7",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "トレース：1回の回答の中身を見て、原因を探す - 2／4 何を記録すれば、再現し、比べられるか？- run で「下がった」と分かったら、トレースで「なぜ」を探す - 演習ではゲートの実行で、1件ずつの回答のトレースがMLflowに残る（第5"
+                }
+            ]
+        },
+        {
+            "name": "vector_search",
+            "args": {
+                "query": "第5回 実施日時 カリキュラム スケジュール"
+            },
+            "results": [
+                {
+                    "block_id": "5246f637-5a97-4727-b315-fe45b5fd8ab0",
+                    "title": "第一回　事務アナウンス",
+                    "retrieval_source": "vector",
+                    "score": 0.7780997194231054,
+                    "visible": true,
+                    "excerpt": "講義予定｜カリキュラム 前半 - 第1回 2026／10／19（月） 19：00～20：45 - 担当：岩澤有祐・佐藤良明 - カリキュラム：AIエンジニアリング概論とAIコーディング - 第2回 2026／10／26（月） 19：00～2"
+                },
+                {
+                    "block_id": "5246f637-5a97-4727-b315-fe45b5fd8ab0",
+                    "title": "第一回　事務アナウンス",
+                    "retrieval_source": "vector",
+                    "score": 0.768618782108185,
+                    "visible": true,
+                    "excerpt": "講義予定｜カリキュラム 前半 - 第1回 2026／10／19（月） 19：00～20：45 - 担当：岩澤有祐・佐藤良明 - カリキュラム：AIエンジニアリング概論とAIコーディング - 第2回 2026／10／26（月） 19：00～2"
+                },
+                {
+                    "block_id": "c58accfa-6462-4a68-9260-45daf5bef841",
+                    "title": "第5回 文字起こし資料",
+                    "retrieval_source": "vector",
+                    "score": 0.746688089884031,
+                    "visible": false,
+                    "excerpt": "11月21日土曜日の19時から20時に第5回のオフィスアワーというところで、学びを実践で活かそうというテーマで開催をします。 昨年度の最終課題を題材に、第1回から第5回の講義内容がどこでどう使えるかっていうところを一緒に読み解いていければな"
+                },
+                {
+                    "block_id": "fcab4b15-d756-43d8-aa42-a27e41ad1804",
+                    "title": "第一回 音声書き起こし",
+                    "retrieval_source": "vector",
+                    "score": 0.7436634516483493,
+                    "visible": false,
+                    "excerpt": "で、これはなんか職種、最近の求人分析をして、結局どういう仕事が求められてるの、どういうスキルが求められてるのっていうのを、あの、分析したものだそうですけれども、まあこういったものもあの、関心ある人は、あの、見てもらいながら、この講義がどう当"
+                },
+                {
+                    "block_id": "f664d244-4139-48fd-985e-97b707393916",
+                    "title": "第一回　事務アナウンス",
+                    "retrieval_source": "vector",
+                    "score": 0.742785726637122,
+                    "visible": true,
+                    "excerpt": "講義予定｜カリキュラム 後半 - 第8回 2026/12/7（月） 19:00～20:45 担当: 岡田領, 佐藤良明 カリキュラム: MLOps とライフサイクル管理 - 第9回 2026/12/14（月） 19:00～20:45 担当:"
+                }
+            ]
+        }
+    ],
+    "answer_basis": {
+        "declared": true,
+        "answer_type": "grounded",
+        "declared_ids": [
+            "5246f637-5a97-4727-b315-fe45b5fd8ab0"
+        ],
+        "accepted_ids": [
+            "5246f637-5a97-4727-b315-fe45b5fd8ab0"
+        ],
+        "rejected": []
+    },
+    "citations": [
+        {
+            "block_id": "5246f637-5a97-4727-b315-fe45b5fd8ab0",
+            "title": "第一回　事務アナウンス"
+        }
+    ],
+    "answer": "「AIエンジニアリング実践講座」の講義スケジュールによると、第5回の実施日時は以下の通りです。\n\n* **日時**：2026年11月16日（月） 19:00〜20:45\n* **テーマ**：基盤モデルとデータ",
+    "answer_chars": 104,
+    "elapsed_s": 4.1,
+    "usage": {
+        "input_tokens": 18194,
+        "output_tokens": 185
+    }
+}
+{
+    "ts": "2026-12-19T14:24:45+00:00",
+    "thread_id": "6e73c67f-6dd3-4170-ab55-018dd3df3b26",
+    "sequence_id": "524ac1ad-dfc2-48db-abf3-1c90b44337df",
+    "question": "通常の講座の課題の期限と、最終課題の期限の違いについて教えてください。",
+    "versions": {
+        "model": "gemini-3.5-flash-lite",
+        "system_prompt_sha256": "657aa0594389",
+        "index": {
+            "path": "/workspaces/open-quri/apps/demo-api/data/index.sqlite",
+            "modified_at": "2026-12-14T12:19:30+00:00"
+        }
+    },
+    "tool_calls": [
+        {
+            "name": "keyword_search",
+            "args": {
+                "query": "課題 期限 最終課題"
+            },
+            "results": [
+                {
+                    "block_id": "1793c2da-5927-450d-999c-fb1cabaeb87a",
+                    "title": "第6回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "宿題・出席については、原則1週間後っていうところで設定していますが、宿題に限ってレイトサブミッションというような形で期限後にも提出いただけるようにしておりますので、是非こちらもご活用いただければと思います。ただこちら、救済措置という形にして"
+                },
+                {
+                    "block_id": "c58accfa-6462-4a68-9260-45daf5bef841",
+                    "title": "第5回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "11月21日土曜日の19時から20時に第5回のオフィスアワーというところで、学びを実践で活かそうというテーマで開催をします。 昨年度の最終課題を題材に、第1回から第5回の講義内容がどこでどう使えるかっていうところを一緒に読み解いていければな"
+                },
+                {
+                    "block_id": "8bf29e1e-7368-40d2-8419-3dc22e3f096b",
+                    "title": "第5回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "かなり余裕を持った設定にはしておりますので、万が一提出できなかった回とかがあればね、ご提出ください。 ただ、出席アンケートのところ、宿題も含めてですけど、全体で6割以上の提出率が必要という形になってますので、出席アンケートだけはちゃんと出す"
+                },
+                {
+                    "block_id": "46178242-3abb-4022-a4e1-279522dff9e4",
+                    "title": "第3回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "宿題の提出の方法についても、少し表示ですね、先週から改善をしておりますが、提出した後に提出状況が採点待ちですっていう風な表示になっていれば、提出オッケーという形になりますので、こちらも少し分かりにくいんですけども、提出採点待ちになっていれば"
+                },
+                {
+                    "block_id": "140daea2-d9a2-4ada-8616-ff1144899a21",
+                    "title": "第二回演習講義資料_予習用",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "手順5 セクション 6：知識を問う質問 FAQ にも学習データにも無いことを聞いたとき、確認を求めたか、断定したか。- 質問 - FAQ に無い事実3問（望ましい応答は「確認が必要」） - ・最終課題の締切 - ・担当教員の名前 - ・次回"
+                }
+            ]
+        },
+        {
+            "name": "keyword_search",
+            "args": {
+                "query": "最終課題 締め切り 期限"
+            },
+            "results": [
+                {
+                    "block_id": "c58accfa-6462-4a68-9260-45daf5bef841",
+                    "title": "第5回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "11月21日土曜日の19時から20時に第5回のオフィスアワーというところで、学びを実践で活かそうというテーマで開催をします。 昨年度の最終課題を題材に、第1回から第5回の講義内容がどこでどう使えるかっていうところを一緒に読み解いていければな"
+                },
+                {
+                    "block_id": "9f1d86de-2cf2-4b1b-b13b-23ae9f610c48",
+                    "title": "第8回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "あと少しもしかしたらハードルが高いよと感じられる方もいらっしゃるかもしれないんですが、受講生投稿ハブ、こちらNotionのナレッジハブになります。 PVの数ですね。 一応Notionの方から確認できるので、PVの数だったりとか、あと記事の数"
+                },
+                {
+                    "block_id": "d5ab9763-2aa8-449e-af25-383308f203d5",
+                    "title": "第6回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "もしつけていただける場合は、GitHubのリポジトリの方に動画も含めて入れていただくようにお願いします。 スケジュール、スケジュールじゃないな、すいません。 この前に、修了要件だったり評価の観点についてはこちらに記載をしている通りとなります"
+                },
+                {
+                    "block_id": "1793c2da-5927-450d-999c-fb1cabaeb87a",
+                    "title": "第6回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "宿題・出席については、原則1週間後っていうところで設定していますが、宿題に限ってレイトサブミッションというような形で期限後にも提出いただけるようにしておりますので、是非こちらもご活用いただければと思います。ただこちら、救済措置という形にして"
+                },
+                {
+                    "block_id": "8bf29e1e-7368-40d2-8419-3dc22e3f096b",
+                    "title": "第5回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "かなり余裕を持った設定にはしておりますので、万が一提出できなかった回とかがあればね、ご提出ください。 ただ、出席アンケートのところ、宿題も含めてですけど、全体で6割以上の提出率が必要という形になってますので、出席アンケートだけはちゃんと出す"
+                }
+            ]
+        }
+    ],
+    "answer_basis": {
+        "declared": true,
+        "answer_type": "grounded",
+        "declared_ids": [
+            "c58accfa-6462-4a68-9260-45daf5bef841",
+            "d5ab9763-2aa8-449e-af25-383308f203d5",
+            "1793c2da-5927-450d-999c-fb1cabaeb87a"
+        ],
+        "accepted_ids": [],
+        "rejected": [
+            {
+                "id": "1793c2da-5927-450d-999c-fb1cabaeb87a",
+                "reason": "not_visible"
+            },
+            {
+                "id": "c58accfa-6462-4a68-9260-45daf5bef841",
+                "reason": "not_visible"
+            },
+            {
+                "id": "d5ab9763-2aa8-449e-af25-383308f203d5",
+                "reason": "not_visible"
+            }
+        ]
+    },
+    "citations": [],
+    "answer": "「AIエンジニアリング実践講座」における、通常の講座の宿題と最終課題の期限の違いは以下の通りです。\n\n* **通常の講座の宿題の期限**\n  * 原則として**講義の約1週間後**（例：各回の講義後、翌週の月曜日17:00など）が通常の期限として設定されています。\n  * ※通常の期限に間に合わなかった場合でも、救済措置として期限後から**一律で2月1日まで**提出を受け付ける「レイトサブミッション」制度が用意されています（ただし、期限内提出とは評価基準や扱いが異なります）。\n\n* **最終課題の期限**\n  * 各回ごとの短い期限とは異なり、開発に時間がかかる大規模なプロジェクト形式となっているため、**3月1日**が締め切りとして設定されています。\n\nこのように、各回の宿題は原則1週間後の期限（およびレイトサブミッションによる救済）となっているのに対し、最終課題はより長期的なスケジュール（3月1日締め切り）で計画的に取り組む形になっています。",
+    "answer_chars": 429,
+    "elapsed_s": 3.6,
+    "usage": {
+        "input_tokens": 20454,
+        "output_tokens": 407
+    }
+}
+{
+    "ts": "2026-12-19T14:25:00+00:00",
+    "thread_id": "6e73c67f-6dd3-4170-ab55-018dd3df3b26",
+    "sequence_id": "85a319d1-75a0-49a4-9357-fb47383f674e",
+    "question": "通常の講座の宿題が完了となるために必要なステップについて教えてください。",
+    "versions": {
+        "model": "gemini-3.5-flash-lite",
+        "system_prompt_sha256": "657aa0594389",
+        "index": {
+            "path": "/workspaces/open-quri/apps/demo-api/data/index.sqlite",
+            "modified_at": "2026-12-14T12:19:30+00:00"
+        }
+    },
+    "tool_calls": [
+        {
+            "name": "keyword_search",
+            "args": {
+                "query": "宿題 完了 提出 ステップ"
+            },
+            "results": [
+                {
+                    "block_id": "12473347-0ff7-4144-a936-3d7ae37e0e71",
+                    "title": "第8回　宿題",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "宿題の提出 演習と同じ lectures/08/answer.md の「宿題」欄に書き、同じ lec08 ブランチに push します。します。 **Figure: answer.md の書き方・提出条件** 左側の青枠には、answer."
+                },
+                {
+                    "block_id": "11e73a3e-f2fc-4b5d-8dd3-2ae34224edeb",
+                    "title": "第8回_演習資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "宿題の提出 演習と同じ lectures/08/answer.md の「宿題」欄に書き、同じ lec08 ブランチに push します。します。 **Figure: 宿題記述と提出に関する詳細** 左側には『answer.md の「宿題」に"
+                },
+                {
+                    "block_id": "efbec3f6-1f0d-43cc-b0d1-07369bb1b492",
+                    "title": "第6回　宿題",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "宿題の提出 演習と同じ lectures/06/answer.md の「宿題」欄に書いて提出します。の「宿題」欄に書いて提出します。 answer.md の「宿題」に書くこと - ・取り組んだレベル（基礎／実装／発展） - ・やったこと -"
+                },
+                {
+                    "block_id": "40ec8ef3-23e4-4872-8d46-b9327af71e18",
+                    "title": "第6回 演習講義資料‗予習用",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "宿題の提出 演習と同じ lectures/06/answer.md の「宿題」欄に書いて提出します。の「宿題」欄に書いて提出します。 answer.md の「宿題」に書くこと - ・取り組んだレベル（基礎／実装／発展） - ・やったこと -"
+                },
+                {
+                    "block_id": "41aacccd-cb19-4567-8e44-59b56da4b822",
+                    "title": "第6回 演習講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "宿題の提出 演習と同じ lectures/06/answer.md の「宿題」欄に書いて提出します。の「宿題」欄に書いて提出します。 answer.md の「宿題」に書くこと - 取り組んだレベル（基礎／実装／発展） - やったこと - 結"
+                }
+            ]
+        }
+    ],
+    "answer_basis": {
+        "declared": true,
+        "answer_type": "grounded",
+        "declared_ids": [
+            "12473347-0ff7-4144-a936-3d7ae37e0e71",
+            "11e73a3e-f2fc-4b5d-8dd3-2ae34224edeb"
+        ],
+        "accepted_ids": [
+            "12473347-0ff7-4144-a936-3d7ae37e0e71",
+            "11e73a3e-f2fc-4b5d-8dd3-2ae34224edeb"
+        ],
+        "rejected": []
+    },
+    "citations": [
+        {
+            "block_id": "12473347-0ff7-4144-a936-3d7ae37e0e71",
+            "title": "第8回　宿題"
+        },
+        {
+            "block_id": "11e73a3e-f2fc-4b5d-8dd3-2ae34224edeb",
+            "title": "第8回_演習資料"
+        }
+    ],
+    "answer": "「AIエンジニアリング実践講座」の通常の講座における宿題が完了となるために必要なステップや条件は、教材（講義資料）によると以下の通りです。\n\n1. **取り組む**\n   * 基礎／実装／発展などのレベルの中から、**どれか1つのレベルで完了**させる（すべてのレベルをやる必要はなく、いずれか1つを完了させることが完了条件となっています）。\n2. **answer.mdに記載する**\n   * 各回の演習フォルダ内にある `answer.md` の「宿題」欄に、以下の項目を記述します。\n     * 取り組んだレベル（基礎／実装／発展）\n     * やったこと\n     * 結果\n     * 気づき・疑問\n   * ※AIツールを使用しても構いませんが、自分で確かめた内容を記載する必要があります。\n3. **提出する**\n   * 記述した `answer.md` を、対応するブランチ（例: 各回の演習用ブランチ）に **push** して提出します。",
+    "answer_chars": 434,
+    "elapsed_s": 2.8,
+    "usage": {
+        "input_tokens": 9314,
+        "output_tokens": 343
+    }
+}
+{
+    "ts": "2026-12-19T14:25:22+00:00",
+    "thread_id": "6e73c67f-6dd3-4170-ab55-018dd3df3b26",
+    "sequence_id": "c1577831-80ed-44a3-a0e4-8139cfd386a8",
+    "question": "最終課題を完了するための提出物について教えてください。",
+    "versions": {
+        "model": "gemini-3.5-flash-lite",
+        "system_prompt_sha256": "657aa0594389",
+        "index": {
+            "path": "/workspaces/open-quri/apps/demo-api/data/index.sqlite",
+            "modified_at": "2026-12-14T12:19:30+00:00"
+        }
+    },
+    "tool_calls": [
+        {
+            "name": "keyword_search",
+            "args": {
+                "query": "最終課題 提出物 完了"
+            },
+            "results": [
+                {
+                    "block_id": "a2a51c60-6baa-4a4c-a9ee-432c351f2a29",
+                    "title": "第6回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "1つは、パブリックになってるので、他の人のリポジトリそのままコピーできちゃうっていうところも、実はあったりはするんですが、こういったところで、リポジトリでしっかりとプッシュをしていただいてると、ちゃんとご自身で取り組んでいただいたんだってい"
+                },
+                {
+                    "block_id": "72c56d2b-6987-41e6-b2f7-24059e63e139",
+                    "title": "第6回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "実際のニーズを踏まえて課題を捉えて、AIを活用したプロダクトを自ら構想し形にするという力を、是非この最終課題を通して実践いただきたいなという風に思います。 取り組みについてはAIエンジニアリング実践講座の受講生が個人で取り組んでいただく形に"
+                },
+                {
+                    "block_id": "9c042cda-9ae2-412a-a214-591886e07e9b",
+                    "title": "第5回　宿題",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "宿題：どれか1つで完了 基礎・実装・発展から1つ選びます。 どれか1つに取り組めば完了です。 **Figure: 課題レベルごとの取り組み内容と提出物** 3つのレベル（基礎、実装、発展）ごとに、取り組むべき内容と提出すべきものをまとめた表"
+                },
+                {
+                    "block_id": "8bf29e1e-7368-40d2-8419-3dc22e3f096b",
+                    "title": "第5回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "かなり余裕を持った設定にはしておりますので、万が一提出できなかった回とかがあればね、ご提出ください。 ただ、出席アンケートのところ、宿題も含めてですけど、全体で6割以上の提出率が必要という形になってますので、出席アンケートだけはちゃんと出す"
+                },
+                {
+                    "block_id": "2935fb33-3807-4be7-9ea4-da727003cc2e",
+                    "title": "第一回　講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "最終課題の概要 - 概要 - アプリケーション開発 - 詳細 - プロジェクト候補（10程度を準備予定）から選択してアプリケーションを開発。テーマ例は次のページ - 期間 - 第6回で予告→第13回で詳細を説明 - 評価基準 - 提出物：説"
+                }
+            ]
+        }
+    ],
+    "answer_basis": {
+        "declared": true,
+        "answer_type": "grounded",
+        "declared_ids": [
+            "a2a51c60-6baa-4a4c-a9ee-432c351f2a29",
+            "72c56d2b-6987-41e6-b2f7-24059e63e139"
+        ],
+        "accepted_ids": [],
+        "rejected": [
+            {
+                "id": "a2a51c60-6baa-4a4c-a9ee-432c351f2a29",
+                "reason": "not_visible"
+            },
+            {
+                "id": "72c56d2b-6987-41e6-b2f7-24059e63e139",
+                "reason": "not_visible"
+            }
+        ]
+    },
+    "citations": [],
+    "answer": "「AIエンジニアリング実践講座」の最終課題を完了するために必要な提出物は、以下の**2点**となります。これらはオムニキャンパスのレポート機能から提出する形になります。\n\n1. **説明資料（PDF）**\n   * 動作している画面のスクリーンショットなどを確認できるように含めておく必要があります。\n   * 基本的な記載事項として、説明資料（PDF）と重複する内容も含まれますが、GitHubのREADMEにも取り組み内容や機能説明などを記載する必要があります。\n\n2. **GitHubのリポジトリのURL**\n   * リポジトリは**パブリック（公開）**に設定し、成果物を参考にできるよう **Apache License 2.0** を付与する必要があります。\n   * **READMEの記載**：最終課題での取り組みの節を設け、取り組んだ内容、機能の説明、起動手順、特に評価してほしいポイントなどを記載します。\n   * **注意事項**：APIキー等の機密情報や、公開できないデータセットはGitHubにコミットしないよう注意してください。\n   * （※動作確認用の動画は任意ですが、あれば参考にされます）",
+    "answer_chars": 514,
+    "elapsed_s": 2.9,
+    "usage": {
+        "input_tokens": 11851,
+        "output_tokens": 360
+    }
+}
+{
+    "ts": "2026-12-19T14:25:39+00:00",
+    "thread_id": "6e73c67f-6dd3-4170-ab55-018dd3df3b26",
+    "sequence_id": "9144bee1-d8c3-41f2-b5b5-beb3c1572422",
+    "question": "第7回の演習でawsにログインするために必要なステップについて教えてください。",
+    "versions": {
+        "model": "gemini-3.5-flash-lite",
+        "system_prompt_sha256": "657aa0594389",
+        "index": {
+            "path": "/workspaces/open-quri/apps/demo-api/data/index.sqlite",
+            "modified_at": "2026-12-14T12:19:30+00:00"
+        }
+    },
+    "tool_calls": [
+        {
+            "name": "keyword_search",
+            "args": {
+                "query": "第7回 aws ログイン"
+            },
+            "results": [
+                {
+                    "block_id": "2f7c9534-65bf-43a0-9d8b-15ae05eff8ad",
+                    "title": "第7回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "皆さんこんばんは。 お時間になりましたのでAIエンジニアリング実践講座2026オータム第7回を開始します。 今日はクラウド・デプロイ・スケーリングというテーマで、講義の方を実施します。 講義に先だって、今日AWSのクラウド環境を用いた演習を"
+                },
+                {
+                    "block_id": "bb9f9d49-b348-481a-b768-0ba7c129bdb8",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "前回までの振り返り 第3・4・7回で決めたことを、今日は仕組みにする 前の回で決めたことを、今日は仕組みに置き換える - 第3回 - 「終わった」は、作業したモデル以外が決める。「終わった」は、作業したモデル以外が決める。 判定に使うテスト"
+                },
+                {
+                    "block_id": "b51b0f44-a2fa-411c-ac3a-1b5167cdfbb9",
+                    "title": "第8回 講義資料_予習用",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "第3・4・7回で決めたことを、今日は仕組みにする - 前の回で決めたことを、今日は仕組みに置き換える - 第3回 - 「終わった」は、作業したモデル以外が決める。「終わった」は、作業したモデル以外が決める。 判定に使うテストは読み取り専用に"
+                },
+                {
+                    "block_id": "126ceb3d-610a-4d95-930b-f6d494b52626",
+                    "title": "第8回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "具体的な回については公にしてるものはないんですけども、一応同じ基準として評価はしてないですっていうところだけ念のためご認識いただければという風に思います。 講義に関する質問については、今日ライブでご参加いただいてる方は是非フォームから直接聞"
+                },
+                {
+                    "block_id": "c683e165-f67d-4fd3-a5f1-b0a61c328a1b",
+                    "title": "第7回 講義・演習資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "演習では、役割をAWSのサービスへ対応づける 構成の役割を押さえた上で、演習に必要なサービスを使う。 **Figure: AWS演習構成図** 図はAWS演習アカウントのサービス構成を示している。 利用者（ブラウザ）はCloudFrontを"
+                }
+            ]
+        },
+        {
+            "name": "keyword_search",
+            "args": {
+                "query": "AWSアクセスポータル 初回ログイン手順"
+            },
+            "results": [
+                {
+                    "block_id": "2f7c9534-65bf-43a0-9d8b-15ae05eff8ad",
+                    "title": "第7回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "皆さんこんばんは。 お時間になりましたのでAIエンジニアリング実践講座2026オータム第7回を開始します。 今日はクラウド・デプロイ・スケーリングというテーマで、講義の方を実施します。 講義に先だって、今日AWSのクラウド環境を用いた演習を"
+                },
+                {
+                    "block_id": "fa47285c-a3e9-4bdb-be08-6603cfc2efc7",
+                    "title": "AIエンジニアリング実践講座_AWSアクセスポータルへの初回ログイン手順",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "AWSアクセスポータルへの初回ログイン手順 AIエンジニアリング実践講座 - 松尾・岩澤研究室 - Matsuo-Iwasawa Lab UTokyo - 許諾なく撮影や第三者への開示を禁止します ©MATSUO-IWASAWA LAB, "
+                },
+                {
+                    "block_id": "6cd1a116-fc07-4375-a699-ded3d1123c88",
+                    "title": "AIエンジニアリング実践講座_AWSアクセスポータルへの初回ログイン手順",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "AWS アクセスポータルへの初回ログイン 下記のように表示されることを確認してください。 - 次回以降は下記のURLにてログインください。 - アクセスポータルURL：https://d-9567b5c296.awsapps.com/sta"
+                },
+                {
+                    "block_id": "c36b859c-d1e2-4c84-b49c-8b890c7c9ecc",
+                    "title": "AIエンジニアリング実践講座_AWSアクセスポータルへの初回ログイン手順",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "AWS アクセスポータルへの初回ログイン 新たにパスワードの登録を行う **Figure: AWSパスワード登録画面のUI** 中央にAWSロゴが表示され、その下に『パスワードを選択』というタイトルと複数の入力フォームやボタンが並ぶユーザー"
+                },
+                {
+                    "block_id": "338a58fc-1943-4f0f-81c4-af642f70af73",
+                    "title": "AIエンジニアリング実践講座_AWSアクセスポータルへの初回ログイン手順",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "AWS アクセスポータルへの初回ログイン Emailアドレス宛に検証コードが送付されるのでメールを確認し入力する **Figure: AWSアクセスポータルの検証画面（日本語）** 左側にはAWSアクセスポータルの初回ログイン時の検証画面が"
+                }
+            ]
+        }
+    ],
+    "answer_basis": {
+        "declared": true,
+        "answer_type": "grounded",
+        "declared_ids": [
+            "2f7c9534-65bf-43a0-9d8b-15ae05eff8ad",
+            "6cd1a116-fc07-4375-a699-ded3d1123c88",
+            "c36b859c-d1e2-4c84-b49c-8b890c7c9ecc",
+            "338a58fc-1943-4f0f-81c4-af642f70af73"
+        ],
+        "accepted_ids": [
+            "6cd1a116-fc07-4375-a699-ded3d1123c88",
+            "c36b859c-d1e2-4c84-b49c-8b890c7c9ecc",
+            "338a58fc-1943-4f0f-81c4-af642f70af73"
+        ],
+        "rejected": [
+            {
+                "id": "2f7c9534-65bf-43a0-9d8b-15ae05eff8ad",
+                "reason": "not_visible"
+            }
+        ]
+    },
+    "citations": [
+        {
+            "block_id": "6cd1a116-fc07-4375-a699-ded3d1123c88",
+            "title": "AIエンジニアリング実践講座_AWSアクセスポータルへの初回ログイン手順"
+        },
+        {
+            "block_id": "c36b859c-d1e2-4c84-b49c-8b890c7c9ecc",
+            "title": "AIエンジニアリング実践講座_AWSアクセスポータルへの初回ログイン手順"
+        },
+        {
+            "block_id": "338a58fc-1943-4f0f-81c4-af642f70af73",
+            "title": "AIエンジニアリング実践講座_AWSアクセスポータルへの初回ログイン手順"
+        }
+    ],
+    "answer": "「AIエンジニアリング実践講座」の第7回演習でAWSにログインするために必要なステップは、Quriに掲載されている資料「AWSアクセスポータルへの初回ログイン手順」に基づき、以下の通りとなります。\n\n1. **アクセスとメール確認**\n   * 事前に案内されているアクセスポータルURL（`https://d-9567b5c296.awsapps.com/start/`）にアクセスします。\n   * 入力したユーザー名（メールアドレス）宛てに**確認コード（検証コード）**が記載されたメールが届くため、画面にそのコードを入力して本人確認を行います。\n\n2. **パスワードの新規登録**\n   * メールアドレスの検証が完了した後、AWSアクセスポータルへのサインイン用となる**新しいパスワードを設定**します。\n\n3. **アクセスポータルでの権限確認とログイン**\n   * サインイン後、講座の前日目処に付与されている**「Student Role」**の権限（アクセスキー）がアカウント上に表示されていることを確認し、ログインを完了させます。",
+    "answer_chars": 479,
+    "elapsed_s": 3.8,
+    "usage": {
+        "input_tokens": 21243,
+        "output_tokens": 448
+    }
+}
+{
+    "ts": "2026-12-19T14:26:03+00:00",
+    "thread_id": "6e73c67f-6dd3-4170-ab55-018dd3df3b26",
+    "sequence_id": "4d5d9633-9545-466a-acfb-0f6e13dc7ffb",
+    "question": "第8回の演習でmlflowを利用するために必要なステップについて教えてください。",
+    "versions": {
+        "model": "gemini-3.5-flash-lite",
+        "system_prompt_sha256": "657aa0594389",
+        "index": {
+            "path": "/workspaces/open-quri/apps/demo-api/data/index.sqlite",
+            "modified_at": "2026-12-14T12:19:30+00:00"
+        }
+    },
+    "tool_calls": [
+        {
+            "name": "keyword_search",
+            "args": {
+                "query": "第8回 mlflow"
+            },
+            "results": [
+                {
+                    "block_id": "c2d93b45-0f9a-42cb-b011-8dc2d87759f8",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "評価を CI に入れる道具と、AI の PR を止める仕組みはもうある 品質ゲート（スライド34）と「ゲートを書き換えさせない」（スライド41）の実例 - 例: promptfoo の GitHub Action - 何をするか: プロンプ"
+                },
+                {
+                    "block_id": "9e4c1e46-41ff-4ae8-a9ce-b4c8f9e142f1",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "トレースの形式は、OpenTelemetry の規約にそろいつつある 生成AI向けの規約（gen ai.*）は、まだ Development。 名前が変わることがある **Figure: 生成AI向け OpenTelemetry規約一覧表*"
+                },
+                {
+                    "block_id": "662b9157-e65f-44ef-86de-4536e9e291a1",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "MLflow は、トレース・評価・プロンプトの版を1か所に残す 演習で使う MLflow の生成AI向け機能（3.18.0、2026-11-04 公開） **Figure: MLflow生成AI向け機能一覧表** MLflowの生成AI向け"
+                },
+                {
+                    "block_id": "1ff24f4f-ee4a-4f8a-a006-2c24e634de61",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "補足 補足：最新動向と詳しい説明（目次） 質問が出たときに開く。どのページも一次情報で確かめた（確認日は各ページの出典の行） - MLflow の生成AI向け機能（トレース、評価、プロンプトの版）（スライド60） - 評価と監視の道具の、提"
+                },
+                {
+                    "block_id": "350df265-133f-4532-bed8-8cd25fb82682",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "今日の演習：変更を記録し、品質が落ちる変更をゲートで止め、元に戻す 使う道具と手順の詳細は演習資料で **Figure: 変更記録・ゲート・復帰の4ステップ手順図** 4つのステップの流れを示す図。4つのステップの流れを示す図。 左から右に"
+                }
+            ]
+        }
+    ],
+    "answer_basis": {
+        "declared": true,
+        "answer_type": "grounded",
+        "declared_ids": [
+            "350df265-133f-4532-bed8-8cd25fb82682"
+        ],
+        "accepted_ids": [
+            "350df265-133f-4532-bed8-8cd25fb82682"
+        ],
+        "rejected": []
+    },
+    "citations": [
+        {
+            "block_id": "350df265-133f-4532-bed8-8cd25fb82682",
+            "title": "第8回_講義資料"
+        }
+    ],
+    "answer": "「AIエンジニアリング実践講座」の第8回「MLOps とライフサイクル管理」の演習で MLflow を利用するために必要なステップや前提条件は、講義資料によると以下の通りです。\n\n第8回の演習では、Codespacesの中でMLflowが動作する仕組みになっているため、**外部のMLflowサービスへの事前のユーザー登録などは不要**です。具体的には以下の環境やものを使用して演習を行います。\n\n* **使用するもの**：\n  * GitHub Codespaces（自分のフォークリポジトリを使用）\n  * Gemini API のキー\n  * Codespaces内で動く MLflow（登録不要）\n\n演習の流れとしては、主に以下の4つのステップに沿って進めます。\n1. ゲートを実行し、runを MLflow で確認する\n2. あえてコードやプロンプトを変更（出典の指示を消すなど）して、テストは通るが品質ゲートで止まる状態を確認する\n3. 2つのrunとトレースを用いて原因を切り分ける\n4. 元に戻し、ゲートを再度通す",
+    "answer_chars": 465,
+    "elapsed_s": 2.9,
+    "usage": {
+        "input_tokens": 13603,
+        "output_tokens": 309
+    }
+}
