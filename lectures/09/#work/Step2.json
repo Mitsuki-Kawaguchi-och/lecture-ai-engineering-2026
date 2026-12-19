@@ -1,0 +1,508 @@
+{
+    "ts": "2026-12-19T13:52:54+00:00",
+    "thread_id": "328c883d-e19a-4213-ae5d-8dfdec126398",
+    "sequence_id": "f9d9ab9c-d00a-4bd8-bb54-ca55e3d7cec3",
+    "question": "第3回の宿題の提出方法を教えてください",
+    "versions": {
+        "model": "gemini-3.5-flash-lite",
+        "system_prompt_sha256": "e8bc154203bc",
+        "index": {
+            "path": "/workspaces/open-quri/apps/demo-api/data/index.sqlite",
+            "modified_at": "2026-12-14T12:19:30+00:00"
+        }
+    },
+    "tool_calls": [
+        {
+            "name": "keyword_search",
+            "args": {
+                "query": "第3回 宿題 提出方法"
+            },
+            "results": [
+                {
+                    "block_id": "53708ea3-6c66-4b6d-a6b4-871d59ef02f0",
+                    "title": "第6回　宿題",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "宿題の進め方（実装・発展） 実装では自分でツールを追加します。 発展では、自分が使っているソフトウェアの MCP の設定方法を調べます。 - 実装：自分でツールを追加する - ・第3回で作ったmake_quizを、app/mcp_serve"
+                },
+                {
+                    "block_id": "d6ade72b-fde8-4d08-9dbf-2a648155ac76",
+                    "title": "第6回　宿題",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "宿題：どれか 1 つで完了 宿題は、基礎・実装・発展の 3 つのレベルから 1 つを選びます。 どれか 1 つに取り組めば完了です。 - 基礎: 演習で使った用語集の MCP サーバーに、ツールをもう 1 つ公開します（get_lectur"
+                },
+                {
+                    "block_id": "9e930a31-fa50-4135-ac82-81213c38da27",
+                    "title": "第6回 演習講義資料‗予習用",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "宿題の進め方（実装・発展） 実装では自分でツールを追加します。 発展では、自分が使っているソフトウェアの MCP の設定方法を調べます。 - 実装：自分でツールを追加する - ・第3回で作った make_quiz を app/mcp_ser"
+                },
+                {
+                    "block_id": "6f3c664c-8d8f-4670-8636-a2f9c5d96b22",
+                    "title": "第6回 演習講義資料‗予習用",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "宿題：どれか 1 つで完了 宿題は、基礎・実装・発展の 3 つのレベルから 1 つを選びます。 どれか 1 つに取り組めば完了です。 - レベル 内容 - 基礎：演習で使った用語集の MCP サーバーに、ツールをもう 1 つ公開します（ge"
+                },
+                {
+                    "block_id": "ecd1794a-d494-460a-9e90-6344b25ad42f",
+                    "title": "第6回 演習講義資料‗予習用",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "STEP 2：エージェントに質問して、ツールの呼び出しを見る 約 4 分｜ゴール：質問に答えるとき、MCP サーバーのツールが呼ばれていることを確かめる - コマンド（第3回の演習と同じ質問です） - uv run python -m ap"
+                }
+            ]
+        },
+        {
+            "name": "keyword_search",
+            "args": {
+                "query": "第3回 提出"
+            },
+            "results": [
+                {
+                    "block_id": "57f93a39-4eac-4ba8-8b0d-4532a2c7b081",
+                    "title": "第6回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "fetchのサーバーの場合ですと、インターネットにこの検索した分、クエリのURLが流れていく可能性がありますとか、AWSの場合だとこうKnowledgeサーバーにアクセスする際に、この途中でも分かったと思うんですけども、こう検索クエリなどを"
+                },
+                {
+                    "block_id": "1793c2da-5927-450d-999c-fb1cabaeb87a",
+                    "title": "第6回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "宿題・出席については、原則1週間後っていうところで設定していますが、宿題に限ってレイトサブミッションというような形で期限後にも提出いただけるようにしておりますので、是非こちらもご活用いただければと思います。ただこちら、救済措置という形にして"
+                },
+                {
+                    "block_id": "f166d5c6-5e8a-4b03-a758-79114a63b687",
+                    "title": "第4回宿題資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "宿題：どれか 1 つで完了 基礎・実装・発展の３つのレベルから１つを選んで取り組みます。 どれか１つに取り組めば完了です。- レベル - 内容 - 基礎 - 採点のモデル（AIE_MODEL）か、rubric.mdの文言か、判定の順序（理由"
+                },
+                {
+                    "block_id": "8d4d0ee2-e0db-4d35-a5c8-a7a2dc57ec8e",
+                    "title": "第4回 演習講義資料 予習用",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "宿題：どれか 1 つで完了 基礎・実装・発展の 3 つのレベルから 1 つを選んで取り組みます。 どれか 1 つに取り組めば完了です。- 基礎：採点のモデル（AIE_MODEL）か、rubric.mdの文言か、判定の順序（理由を先に書かせる"
+                },
+                {
+                    "block_id": "f2ab7bb4-c3ff-4781-a9f2-0e0688839faa",
+                    "title": "第4回 演習講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "宿題：どれか 1 つで完了 基礎・実装・発展の３つのレベルから１つを選んで取り組みます。 どれか１つに取り組めば完了です。- 基礎： - 採点のモデル（AIE_MODEL）か、rubric.mdの文言か、判定の順序（理由を先に書かせる／後に"
+                }
+            ]
+        },
+        {
+            "name": "keyword_search",
+            "args": {
+                "query": "第3回 提出 lectures/03"
+            },
+            "results": [
+                {
+                    "block_id": "5289b35b-68dd-4e11-bcbc-653f375802d9",
+                    "title": "第3回 演習講義資料 予習用",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "手順6 answer.md を書いて PR を出し、Codespaces を停止する lectures/03/answer.md を書き、作業ブランチ lec03 から自分の fork の main へ PR を出す。- answer.md"
+                },
+                {
+                    "block_id": "4dcf73f1-7d7e-466f-8808-b716c246d718",
+                    "title": "第3回 演習講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "手順6 answer.md を書いて PR を出し、Codespaces を停止する lectures/03/answer.md を書き、作業ブランチ lec03 から自分の fork の main へ PR を出す。- answer.md"
+                },
+                {
+                    "block_id": "57f93a39-4eac-4ba8-8b0d-4532a2c7b081",
+                    "title": "第6回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "fetchのサーバーの場合ですと、インターネットにこの検索した分、クエリのURLが流れていく可能性がありますとか、AWSの場合だとこうKnowledgeサーバーにアクセスする際に、この途中でも分かったと思うんですけども、こう検索クエリなどを"
+                },
+                {
+                    "block_id": "1793c2da-5927-450d-999c-fb1cabaeb87a",
+                    "title": "第6回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "宿題・出席については、原則1週間後っていうところで設定していますが、宿題に限ってレイトサブミッションというような形で期限後にも提出いただけるようにしておりますので、是非こちらもご活用いただければと思います。ただこちら、救済措置という形にして"
+                },
+                {
+                    "block_id": "f166d5c6-5e8a-4b03-a758-79114a63b687",
+                    "title": "第4回宿題資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "宿題：どれか 1 つで完了 基礎・実装・発展の３つのレベルから１つを選んで取り組みます。 どれか１つに取り組めば完了です。- レベル - 内容 - 基礎 - 採点のモデル（AIE_MODEL）か、rubric.mdの文言か、判定の順序（理由"
+                }
+            ]
+        }
+    ],
+    "answer_basis": {
+        "declared": true,
+        "answer_type": "grounded",
+        "declared_ids": [
+            "5289b35b-68dd-4e11-bcbc-653f375802d9"
+        ],
+        "accepted_ids": [
+            "5289b35b-68dd-4e11-bcbc-653f375802d9"
+        ],
+        "rejected": []
+    },
+    "citations": [
+        {
+            "block_id": "5289b35b-68dd-4e11-bcbc-653f375802d9",
+            "title": "第3回 演習講義資料 予習用"
+        }
+    ],
+    "answer": "第3回講義資料（東京大学松尾・岩澤研究室の講座等）によると、第3回の宿題・演習の提出方法は以下の手順で行います。\n\n1. `lectures/03/answer.md` のファイルを書き、内容をまとめます。\n2. ターミナルで以下のコマンドを実行してコミットとプッシュを行います。\n   ```bash\n   git add -A\n   git commit -m \"第3回 演習\"\n   git push -u origin lec03\n   ```\n3. 作業ブランチ `lec03` から、自分の fork したリポジトリの `main` ブランチへ向けて Pull Request（PR）を作成します（base repository の確認に注意してください）。\n\nまずは `lectures/03/answer.md` に必要な内容を記載することから進めてみてください。",
+    "answer_chars": 390,
+    "elapsed_s": 4.6,
+    "usage": {
+        "input_tokens": 23331,
+        "output_tokens": 317
+    }
+}
+{
+    "ts": "2026-12-19T13:53:35+00:00",
+    "thread_id": "328c883d-e19a-4213-ae5d-8dfdec126398",
+    "sequence_id": "dc22ccc3-f241-4ed5-a341-66af71712ec2",
+    "question": "最終課題の宿題の締切はいつまで？",
+    "versions": {
+        "model": "gemini-3.5-flash-lite",
+        "system_prompt_sha256": "e8bc154203bc",
+        "index": {
+            "path": "/workspaces/open-quri/apps/demo-api/data/index.sqlite",
+            "modified_at": "2026-12-14T12:19:30+00:00"
+        }
+    },
+    "tool_calls": [
+        {
+            "name": "keyword_search",
+            "args": {
+                "query": "最終課題 締切"
+            },
+            "results": [
+                {
+                    "block_id": "bef56cfb-ab58-4870-9cec-efa4025eb47c",
+                    "title": "第6回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "あとはグローバルの学生さんについては、今発注も含めて課題準備しているところになりますので、グローバル属性の学生さんについては別途Slackでアナウンスをさせていただきますので、もう少しお待ちいただければという風に思います。おそらくセッション"
+                },
+                {
+                    "block_id": "140daea2-d9a2-4ada-8616-ff1144899a21",
+                    "title": "第二回演習講義資料_予習用",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "手順5 セクション 6：知識を問う質問 FAQ にも学習データにも無いことを聞いたとき、確認を求めたか、断定したか。- 質問 - FAQ に無い事実3問（望ましい応答は「確認が必要」） - ・最終課題の締切 - ・担当教員の名前 - ・次回"
+                },
+                {
+                    "block_id": "40147d6f-0946-46d7-a9f6-1701d0ab90a1",
+                    "title": "第二回演習講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "手順 5 セクション 6：知識を問う質問 FAQ にも学習データにも無いことを聞いたとき、確認を求めたか、断定したか。- 質問 - FAQ に無い事実3問（望ましい応答は「確認が必要」） - - 最終課題の締切 - - 担当教員の名前 - "
+                },
+                {
+                    "block_id": "117fd12d-dd67-42bb-9e82-5528779d2a6c",
+                    "title": "第二回演習講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "手順 5 セクション 6：知識を問う質問 FAQ にも学習データにも無いことを聞いたとき、確認を求めたか、断定したか。質問 - FAQ に無い事実3問（望ましい応答は「確認が必要」） - - 最終課題の締切 - - 担当教員の名前 - - "
+                },
+                {
+                    "block_id": "92b1fc5a-cd60-45fb-a867-c056e38feb3b",
+                    "title": "受講の手引き Student Guide",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "### ツール> [! NOTE]> 💡 以下は当研究室講座共通の案内になります。 講義によっては使用しないツールがあります。 > [! NOTE]> 💡 PCの設定・セキュリティ等で使用できないツールがある場合、ご自身で解決いただくようお"
+                }
+            ]
+        },
+        {
+            "name": "keyword_search",
+            "args": {
+                "query": "最終課題 締切 日時"
+            },
+            "results": [
+                {
+                    "block_id": "bef56cfb-ab58-4870-9cec-efa4025eb47c",
+                    "title": "第6回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "あとはグローバルの学生さんについては、今発注も含めて課題準備しているところになりますので、グローバル属性の学生さんについては別途Slackでアナウンスをさせていただきますので、もう少しお待ちいただければという風に思います。おそらくセッション"
+                },
+                {
+                    "block_id": "c4e6ec1e-c106-47db-a71c-ec0e96422602",
+                    "title": "第4回 講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "LLM-as-a-Judge の例 質問・回答・採点基準を渡し、理由と判定を返させる - 質問 - 第3回の宿題の締め切りは？第3回の宿題の締め切りは？ - 回答（x） - 翌週の金曜日 23:59 です - 採点基準（C） - 資料にない"
+                },
+                {
+                    "block_id": "140daea2-d9a2-4ada-8616-ff1144899a21",
+                    "title": "第二回演習講義資料_予習用",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "手順5 セクション 6：知識を問う質問 FAQ にも学習データにも無いことを聞いたとき、確認を求めたか、断定したか。- 質問 - FAQ に無い事実3問（望ましい応答は「確認が必要」） - ・最終課題の締切 - ・担当教員の名前 - ・次回"
+                },
+                {
+                    "block_id": "40147d6f-0946-46d7-a9f6-1701d0ab90a1",
+                    "title": "第二回演習講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "手順 5 セクション 6：知識を問う質問 FAQ にも学習データにも無いことを聞いたとき、確認を求めたか、断定したか。- 質問 - FAQ に無い事実3問（望ましい応答は「確認が必要」） - - 最終課題の締切 - - 担当教員の名前 - "
+                },
+                {
+                    "block_id": "117fd12d-dd67-42bb-9e82-5528779d2a6c",
+                    "title": "第二回演習講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "手順 5 セクション 6：知識を問う質問 FAQ にも学習データにも無いことを聞いたとき、確認を求めたか、断定したか。質問 - FAQ に無い事実3問（望ましい応答は「確認が必要」） - - 最終課題の締切 - - 担当教員の名前 - - "
+                }
+            ]
+        },
+        {
+            "name": "vector_search",
+            "args": {
+                "query": "最終課題の締切"
+            },
+            "results": [
+                {
+                    "block_id": "44c3ea25-fd87-424f-a4ca-3f2bff8033b2",
+                    "title": "第4回 文字起こし資料",
+                    "retrieval_source": "vector",
+                    "score": 0.8179536619490937,
+                    "visible": false,
+                    "excerpt": "日本時間の来週月曜日17時に回締め切りとなります。 万が一出し忘れた方いらっしゃるかもしれないんですけども、1度も未提出だけで未了になるわけではないので、こちらは是非ご安心いただければと思います。残りの回全部出していただけると、一応ギリギリ"
+                },
+                {
+                    "block_id": "46178242-3abb-4022-a4e1-279522dff9e4",
+                    "title": "第3回 文字起こし資料",
+                    "retrieval_source": "vector",
+                    "score": 0.7972830900495035,
+                    "visible": false,
+                    "excerpt": "宿題の提出の方法についても、少し表示ですね、先週から改善をしておりますが、提出した後に提出状況が採点待ちですっていう風な表示になっていれば、提出オッケーという形になりますので、こちらも少し分かりにくいんですけども、提出採点待ちになっていれば"
+                },
+                {
+                    "block_id": "bef56cfb-ab58-4870-9cec-efa4025eb47c",
+                    "title": "第6回 文字起こし資料",
+                    "retrieval_source": "vector",
+                    "score": 0.7900970200907158,
+                    "visible": false,
+                    "excerpt": "あとはグローバルの学生さんについては、今発注も含めて課題準備しているところになりますので、グローバル属性の学生さんについては別途Slackでアナウンスをさせていただきますので、もう少しお待ちいただければという風に思います。おそらくセッション"
+                },
+                {
+                    "block_id": "44c3ea25-fd87-424f-a4ca-3f2bff8033b2",
+                    "title": "第4回 文字起こし資料",
+                    "retrieval_source": "vector",
+                    "score": 0.7864257900102114,
+                    "visible": false,
+                    "excerpt": "日本時間の来週月曜日17時に回締め切りとなります。 万が一出し忘れた方いらっしゃるかもしれないんですけども、1度も未提出だけで未了になるわけではないので、こちらは是非ご安心いただければと思います。残りの回全部出していただけると、一応ギリギリ"
+                },
+                {
+                    "block_id": "7e39f262-3b62-4504-8ddd-11f9d9aa4afc",
+                    "title": "第二回　講義資料",
+                    "retrieval_source": "vector",
+                    "score": 0.7862994638461993,
+                    "visible": true,
+                    "excerpt": "性質② 知らないことも、それらしく答えてしまう 確率的に「ありそうな文章」を作るので、知識がない質問にも流暢な誤り（ハルシネーション）が出る - 例（説明用） - 受講生：第 14 回の課題の締切はいつですか？回の課題の締切はいつですか？ "
+                }
+            ]
+        }
+    ],
+    "answer_basis": {
+        "declared": true,
+        "answer_type": "mixed",
+        "declared_ids": [
+            "bef56cfb-ab58-4870-9cec-efa4025eb47c"
+        ],
+        "accepted_ids": [],
+        "rejected": [
+            {
+                "id": "bef56cfb-ab58-4870-9cec-efa4025eb47c",
+                "reason": "not_visible"
+            }
+        ]
+    },
+    "citations": [],
+    "answer": "講義資料等（東京大学松尾・岩澤研究室の講座等）において、通常の宿題の締切については「次回講義日の17時まで」と案内されています。\n\nただし、**最終課題の具体的な締切日時や詳細な提出期限**については、該当する講座の資料内では明確に記載や言及が見当たりません。最終課題の課題内容や締切等の詳細なアナウンスについては、オムニキャンパスやSlackなど公式の連絡チャネルをご確認ください。",
+    "answer_chars": 192,
+    "elapsed_s": 7.7,
+    "usage": {
+        "input_tokens": 23681,
+        "output_tokens": 227
+    }
+}
+{
+    "ts": "2026-12-19T13:54:57+00:00",
+    "thread_id": "328c883d-e19a-4213-ae5d-8dfdec126398",
+    "sequence_id": "7ce64799-5e7d-4f8a-b0ed-5ed9bfa0b76d",
+    "question": "第7回と第8回のテーマの違いを教えてください",
+    "versions": {
+        "model": "gemini-3.5-flash-lite",
+        "system_prompt_sha256": "e8bc154203bc",
+        "index": {
+            "path": "/workspaces/open-quri/apps/demo-api/data/index.sqlite",
+            "modified_at": "2026-12-14T12:19:30+00:00"
+        }
+    },
+    "tool_calls": [
+        {
+            "name": "keyword_search",
+            "args": {
+                "query": "第7回 第8回 テーマ 違い"
+            },
+            "results": [
+                {
+                    "block_id": "95b52a75-ca96-4868-a634-6bd5ef363881",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "PostHog など3社は、AIに任せる承認の範囲と止め方を公開し始めた コーディングエージェントが PR の多くを書く会社の公開記録（第7回スライド82の続き） **Figure: AIによるPR承認の運用事例比較表** PostHog、"
+                },
+                {
+                    "block_id": "c2d93b45-0f9a-42cb-b011-8dc2d87759f8",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "評価を CI に入れる道具と、AI の PR を止める仕組みはもうある 品質ゲート（スライド34）と「ゲートを書き換えさせない」（スライド41）の実例 - 例: promptfoo の GitHub Action - 何をするか: プロンプ"
+                },
+                {
+                    "block_id": "62b2dc0b-ccde-4334-ae04-df51da2992a6",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "4／4 本番で、どう見張り、どう戻すか？ 「エラーではない異常」を指標にする 黙って壊れる失敗は、件数や割合の変化として現れる。正常時の値を知っておき、外れたら知らせる - - 出典（第N回）の付かない回答の割合：付け忘れが増えると上がる（"
+                },
+                {
+                    "block_id": "2c783528-dc00-4b6b-9e83-036fd5382561",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "実践ガイド：run に記録するもの - 2／4 何を記録すれば、再現し、比べられるか？- この7つがそろえば、「何が変わったか」を後から機械で突き合わせられる 実践ガイド 2／4 記録するもの（例） - モデルID（版を固定）：gemini"
+                },
+                {
+                    "block_id": "ab01f408-18b4-4a8a-8fc0-f9149b8943fa",
+                    "title": "第8回_講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "Git に置けないもの：版を記録して、指紋を残す 2/4 何を記録すれば、再現し、比べられるか？何を記録すれば、再現し、比べられるか？ 中身を Git に置けなくても、「どの版か」は記録できる 索引：作成に使った埋め込みモデル、チャンクの設"
+                }
+            ]
+        },
+        {
+            "name": "keyword_search",
+            "args": {
+                "query": "第7回 講義資料 テーマ"
+            },
+            "results": [
+                {
+                    "block_id": "2f7c9534-65bf-43a0-9d8b-15ae05eff8ad",
+                    "title": "第7回 文字起こし資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": false,
+                    "excerpt": "皆さんこんばんは。 お時間になりましたのでAIエンジニアリング実践講座2026オータム第7回を開始します。 今日はクラウド・デプロイ・スケーリングというテーマで、講義の方を実施します。 講義に先だって、今日AWSのクラウド環境を用いた演習を"
+                },
+                {
+                    "block_id": "69ce12b2-c7ba-478a-aa26-8638302384c0",
+                    "title": "第5回 演習資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "長い講義資料をチャンクに分ける 長い講義資料 第2回の講義資料から（抜粋・整形） - PEFT：モデル全体ではなく、一部だけを学習する - 全パラメータを更新するFTは重い。全パラメータを更新するFTは重い。 少数のパラメータだけを学習する"
+                },
+                {
+                    "block_id": "09e9f14a-8823-4d2d-b5f1-9910c82bb07b",
+                    "title": "第一回　講義資料",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "講座の進め方 本講座の地図：AI エンジニアリングの工程と各回の対応 **Figure: AIエンジニアリングの工程と各回対応チャート** AIエンジニアリングの主要工程を表した図。左から右に、問題設定（第4回：評価・問題設定）、データ収集"
+                },
+                {
+                    "block_id": "fac5b7b0-68be-4aba-abf0-a598d7940789",
+                    "title": "AIE2026_最終課題_全体概要",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "PJT01 Quri の学習体験と RAG 応答の改善 - 3つのテーマから1つ以上を選び、受講生として使った経験を生かしてQuriを改善します。 - オープンソースとして公開している、open-quri を題材に受講生の皆さんが自由に改善"
+                },
+                {
+                    "block_id": "328fc2c6-1f9e-4bd9-929e-cf938d78b324",
+                    "title": "AIE2026_最終課題_全体概要",
+                    "retrieval_source": "keyword",
+                    "score": 1.0,
+                    "visible": true,
+                    "excerpt": "プロジェクト（PJT）一覧 - いずれも松尾・岩澤研究室で実際に使う、または使う予定のシステムを題材にした案件です。 - 受講生の皆さんが取り組んだ内容が、実際の講座運営に採用される可能性があります。- PJT01 - 受講支援アプリ「Qu"
+                }
+            ]
+        }
+    ],
+    "answer_basis": {
+        "declared": true,
+        "answer_type": "grounded",
+        "declared_ids": [
+            "2f7c9534-65bf-43a0-9d8b-15ae05eff8ad",
+            "09e9f14a-8823-4d2d-b5f1-9910c82bb07b"
+        ],
+        "accepted_ids": [
+            "09e9f14a-8823-4d2d-b5f1-9910c82bb07b"
+        ],
+        "rejected": [
+            {
+                "id": "2f7c9534-65bf-43a0-9d8b-15ae05eff8ad",
+                "reason": "not_visible"
+            }
+        ]
+    },
+    "citations": [
+        {
+            "block_id": "09e9f14a-8823-4d2d-b5f1-9910c82bb07b",
+            "title": "第一回　講義資料"
+        }
+    ],
+    "answer": "東京大学松尾・岩澤研究室の「AIエンジニアリング実践講座2026」の講義資料および全体マップ（AIエンジニアリングの工程）によると、第7回と第8回のテーマの違いは以下の通りです。\n\n* **第7回：クラウド・デプロイ・スケーリング**\n  * **テーマ・工程:** AIエンジニアリングの全体工程における「デプロイ」の段階を扱います。AWSなどのクラウド環境を用いてアプリやシステムを実際にデプロイし、動かすための基盤構築やスケーリング手法について学びます。\n* **第8回：MLOps とライフサイクル管理**\n  * **テーマ・工程:** デプロイした後の「改善・運用（MLOps）」の段階を扱います。モデルのバージョン管理や評価の仕組み、変更の追跡、本番環境での見守りと異常検知など、継続的に品質を維持・管理するためのライフサイクル管理について学びます。",
+    "answer_chars": 382,
+    "elapsed_s": 3.6,
+    "usage": {
+        "input_tokens": 15923,
+        "output_tokens": 355
+    }
+}
